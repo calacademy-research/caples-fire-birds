@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+type: dataset
+title: "Code and data for: A bird's-eye view of mixed-severity fire in the Sierra Nevada: an empirical biodiversity approach to forest resilience"
+authors:
+  - given-names: Mary K.
+    family-names: Clapp
+  - given-names: John P.
+    family-names: Dumbacher
+  - given-names: Becky L.
+    family-names: Estes
+  - given-names: Sarah J.
+    family-names: Jacobs
+  - given-names: Patricia N.
+    family-names: Manley
+  - given-names: Angela M.
+    family-names: White
+  - given-names: Durrell D.
+    family-names: Kapan
+license: CC0-1.0
+doi: "10.5281/zenodo.24734171"
+version: 1.0.0
+repository-code: "https://github.com/calacademy-research/caples-fire-birds"

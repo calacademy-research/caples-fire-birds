@@ -1,0 +1,10 @@
+input/*
+!input/README.md
+!input/SHA256SUMS
+output/
+.Rproj.user/
+.Rhistory
+.DS_Store
+.RData
+.Rdata
+Rplots.pdf
